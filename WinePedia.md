@@ -1,4 +1,4 @@
-<h2 align="center"><br/><br/>
+<h2 align="center"><br/>
 <img width="240" height="50" alt="Logo" src="https://github.com/user-attachments/assets/9350c786-944e-4a2a-9549-e33aa490b32f" />
 </h2>
 
